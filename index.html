@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Fortnite </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <!-- Video de fondo -->
+    <video autoplay muted loop id="video-fondo">
+        <source src="./WhatsApp Video 2025-10-08 at 9.26.15 PM.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="./logo.jpg" alt="Fortnite Logo">
+                Fortnite 
+            </div>
+            <nav>
+                <a href="#" class="nav-item active">Inicio</a>
+                <a href="#" class="nav-item">Armas</a>
+                <a href="#" class="nav-item">Vehículos</a>
+            </nav>
+        </header>
+        <main>
+            <!-- Inicio -->
+            <section id="inicio" class="section active">
+                <div class="hero">
+                    <h1>¡Bienvenido a Fortnite !</h1>
+                    <p>Elige tu arma favorita, selecciona el vehículo y prepárate para la batalla en el mundo de Fortnite.<br>
+                    ¡Demuestra tus habilidades y conviértete en el último sobreviviente!</p>
+                    <a href="#" class="play-button" id="play-btn">¡Jugar ahora!</a>
+                </div>
+            </section>
+            <!-- Armas -->
+            <section id="personajes" class="section">
+                <h2 class="section-title">Armas</h2>
+                <div class="characters-grid">
+                    <div class="character-card">
+                        <img src="./rifle de alsalto.jpg" alt="Rifle de Asalto">
+                        <div class="character-name">Rifle de Asalto</div>
+                        <div class="character-desc">Versátil y confiable para cualquier situación de combate.</div>
+                    </div>
+                    <div class="character-card">
+                        <img src="./escopeta.jpg" alt="Escopeta de Bombeo">
+                        <div class="character-name">Escopeta de Bombeo</div>
+                        <div class="character-desc">Gran daño a corta distancia, ideal para enfrentamientos cercanos.</div>
+                    </div>
+                    <div class="character-card">
+                        <img src="./escar.jpg" alt="SCAR">
+                        <div class="character-name">SCAR</div>
+                        <div class="character-desc">Rifle legendario con alta precisión y daño.</div>
+                    </div>
+                    <div class="character-card">
+                        <img src="./franco.jpg" alt="Rifle de Francotirador">
+                        <div class="character-name">Francotirador</div>
+                        <div class="character-desc">Perfecto para eliminar enemigos a larga distancia.</div>
+                    </div>
+                    <div class="character-card">
+                        <img src="./basuca.jpg" alt="Lanzacohetes">
+                        <div class="character-name">Lanzacohetes</div>
+                        <div class="character-desc">Destruye estructuras y grupos de enemigos con explosivos.</div>
+                    </div>
+                    <div class="character-card">
+                        <img src="./subfucil.jpg" alt="Subfusil">
+                        <div class="character-name">Subfusil</div>
+                        <div class="character-desc">Rápido y eficaz en combates a corta y media distancia.</div>
+                    </div>
+                </div>
+            </section>
+            <!-- Vehículos -->
+            <section id="mapas" class="section">
+                <h2 class="section-title">Vehículos</h2>
+                <div class="maps-grid">
+                    <div class="map-card">
+                        <img src="./coche 1.jpg" alt="Quadcrasher">
+                        <div class="map-name">Quadcrasher</div>
+                        <div class="map-desc">Vehículo todoterreno ideal para recorrer el mapa rápidamente.</div>
+                    </div>
+                    <div class="map-card">
+                        <img src="./coche2.jpg" alt="Baller">
+                        <div class="map-name">Baller</div>
+                        <div class="map-desc">Vehículo esférico con gancho para moverse y protegerse.</div>
+                    </div>
+                    <div class="map-card">
+                        <img src="./coche3.jpg" alt="ATK">
+                        <div class="map-name">ATK</div>
+                        <div class="map-desc">Carrito de golf para moverse en grupo y divertirse.</div>
+                    </div>
+                    <div class="map-card">
+                        <img src="./coche4.jpg" alt="Lancha">
+                        <div class="map-name">Lancha</div>
+                        <div class="map-desc">Perfecta para navegar por ríos y lagos, equipada con misiles.</div>
+                    </div>
+                    <div class="map-card">
+                        <img src="./coche5.jpg" alt="Choppa">
+                        <div class="map-name">Choppa</div>
+                        <div class="map-desc">Helicóptero para desplazarse por el aire y sorprender a los rivales.</div>
+                    </div>
+                    <div class="map-card">
+                        <img src="./coche6.jpg" alt="Whiplash">
+                        <div class="map-name">Whiplash</div>
+                        <div class="map-desc">Auto deportivo para carreras y escapes veloces.</div>
+                    </div>
+                </div>
+            </section>
+            <!-- Jugar (mensaje) -->
+            <section id="jugar" class="section">
+                <div class="play-title">¡Comienza la batalla!</div>
+                <div class="play-desc">
+                    Selecciona tu arma y vehículo en el menú para iniciar la partida.<br>
+                    ¡Prepárate para la acción y la diversión en Fortnite!
+                </div>
+                <a href="#" class="back-link" id="back-link">Volver al inicio</a>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
+<style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            min-height: 100vh;
+            background: #181a20;
+            color: #fff;
+        }
+        #video-fondo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            min-width: 100vw;
+            min-height: 100vh;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            object-fit: cover;
+            opacity: 0.25;
+            background: #000;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 30px 0 10px 0;
+        }
+        .logo {
+            font-family: 'Bangers', cursive;
+            font-size: 2.8rem;
+            color: #38cfff;
+            text-shadow: 2px 2px 0 #fff, 4px 4px 0 #181a20;
+            letter-spacing: 2px;
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            height: 60px;
+            margin-right: 18px;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+        .nav-item {
+            font-family: 'Bangers', cursive;
+            font-size: 1.3rem;
+            color: #fff;
+            background: #38cfff;
+            padding: 10px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px #38cfff60;
+            transition: background 0.2s;
+            cursor: pointer;
+        }
+        .nav-item:hover, .nav-item.active {
+            background: #ffe600;
+            color: #181a20;
+        }
+        .section {
+            display: none;
+        }
+        .section.active {
+            display: block;
+        }
+        .hero {
+            text-align: center;
+            padding: 40px 0 20px 0;
+        }
+        .hero h1 {
+            font-family: 'Bangers', cursive;
+            font-size: 3.2rem;
+            color: #38cfff;
+            text-shadow: 2px 2px 0 #fff, 4px 4px 0 #181a20;
+            margin-bottom: 18px;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 30px;
+        }
+        .play-button {
+            display: inline-block;
+            padding: 18px 50px;
+            background: linear-gradient(90deg, #38cfff 60%, #ffe600 100%);
+            border: none;
+            border-radius: 30px;
+            font-family: 'Bangers', cursive;
+            font-size: 1.5rem;
+            color: #181a20;
+            cursor: pointer;
+            box-shadow: 0 4px 16px #38cfff60;
+            margin-top: 10px;
+            transition: background 0.2s, transform 0.2s;
+        }
+        .play-button:hover {
+            background: linear-gradient(90deg, #ffe600 60%, #38cfff 100%);
+            color: #38cfff;
+            transform: scale(1.07);
+        }
+        .section-title {
+            font-family: 'Bangers', cursive;
+            font-size: 2.2rem;
+            color: #38cfff;
+            text-shadow: 2px 2px 0 #fff, 4px 4px 0 #181a20;
+            text-align: center;
+            margin: 40px 0 20px 0;
+        }
+        .characters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+            margin-bottom: 40px;
+        }
+        .character-card {
+            background: #23272f;
+            border-radius: 18px;
+            box-shadow: 0 4px 16px #38cfff40;
+            padding: 22px 12px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative;
+        }
+        .character-card:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 8px 32px #38cfff80;
+        }
+        .character-card img {
+            width: 110px;
+            height: 110px;
+            object-fit: contain;
+            border-radius: 50%;
+            margin-bottom: 12px;
+            background: #ffe60020;
+            border: 3px solid #ffe600;
+        }
+        .character-name {
+            font-family: 'Bangers', cursive;
+            font-size: 1.2rem;
+            color: #38cfff;
+            margin-bottom: 8px;
+        }
+        .character-desc {
+            font-size: 1em;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .maps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+            margin-bottom: 40px;
+        }
+        .map-card {
+            background: #23272f;
+            border-radius: 18px;
+            box-shadow: 0 4px 16px #ffe60060;
+            padding: 18px 12px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative;
+        }
+        .map-card:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 8px 32px #ffe60080;
+        }
+        .map-card img {
+            width: 100%;
+            max-width: 260px;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 14px;
+            margin-bottom: 10px;
+            border: 3px solid #38cfff;
+        }
+        .map-name {
+            font-family: 'Bangers', cursive;
+            font-size: 1.1rem;
+            color: #38cfff;
+            margin-bottom: 6px;
+        }
+        .map-desc {
+            font-size: 1em;
+            color: #fff;
+        }
+        .play-title {
+            font-family: 'Bangers', cursive;
+            font-size: 2.2rem;
+            color: #38cfff;
+            text-shadow: 2px 2px 0 #fff, 4px 4px 0 #181a20;
+            margin: 40px 0 20px 0;
+            text-align: center;
+        }
+        .play-desc {
+            font-size: 1.2rem;
+            color: #fff;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            font-family: 'Bangers', cursive;
+            font-size: 1.1rem;
+            color: #181a20;
+            background: #38cfff;
+            padding: 10px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px #38cfff60;
+            transition: background 0.2s;
+        }
+        .back-link:hover {
+            background: #ffe600;
+            color: #38cfff;
+        }
+        @media (max-width: 700px) {
+            .logo { font-size: 1.5rem; }
+            .hero h1 { font-size: 2rem; }
+            .section-title { font-size: 1.3rem; }
+        }
+    </style>
+    <script>
+        function showSection(sectionId, navIndex) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+            if (typeof navIndex === 'number') {
+                document.querySelectorAll('.nav-item')[navIndex].classList.add('active');
+            }
+        }
+        window.onload = function() {
+            showSection('inicio', 0);
+            document.getElementById('play-btn').onclick = function(e) {
+                e.preventDefault();
+                showSection('personajes', 1);
+            };
+            document.querySelectorAll('.nav-item').forEach((nav, idx) => {
+                nav.onclick = function(e) {
+                    e.preventDefault();
+                    if (idx === 0) showSection('inicio', idx);
+                    if (idx === 1) showSection('personajes', idx);
+                    if (idx === 2) showSection('mapas', idx);
+                };
+            });
+            document.getElementById('back-link').onclick = function(e) {
+                e.preventDefault();
+                showSection('inicio', 0);
+            };
+        };
+    </script>
+</html>
